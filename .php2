@@ -1,0 +1,27 @@
+<?php
+echo "<h3>Tabel Perkalian 1 - 10</h3>";
+
+echo "<table border='1' cellpadding='8' cellspacing='0'>";
+
+// Header kolom
+echo "<tr><th>bilangan</th>";
+for ($i = 1; $i <= 10; $i++) {
+    echo "<th>$i</th>";
+}
+echo "</tr>";
+
+// Isi tabel
+for ($i = 1; $i <= 10; $i++) {
+
+    // Header baris
+    echo "<tr><th>$i</th>";
+
+    for ($j = 1; $j <= 10; $j++) {
+        echo "<td>" . ($i * $j) . "</td>";
+    }
+
+    echo "</tr>";
+}
+
+echo "</table>";
+?>
